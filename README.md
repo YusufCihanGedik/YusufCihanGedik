@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I'm Yusuf Cihan 👋
+Computer Vision & AI Engineer building real-time and RAG-based AI systems.
+MSc student in Data Science & AI at Sakarya University.
 
-<!--
-**YusufCihanGedik/YusufCihanGedik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### What I do
+- **Computer vision:** detection, tracking, segmentation, pose estimation
+- **Edge AI:** NVIDIA DeepStream, TensorRT, CUDA
+- **LLM systems:** RAG, Ollama, output guardrails
+- **Industry:** quality control, CCTV analytics, perimeter security
 
-Here are some ideas to get you started:
+### AI agent tooling
+Set up and extended:
+- Shared long-term memory for coding agents (Claude Code, Codex)
+- Hybrid (keyword + semantic) search over project knowledge
+- Multi-agent task handoff, reporting and monitoring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech
+Python · C++ · C# · PyTorch · TensorFlow · OpenCV · YOLO · Docker
+
+### Featured projects
+- [RMBG](https://github.com/YusufCihanGedik/RMBG): AI-powered background removal
+- [U-Net](https://github.com/YusufCihanGedik/U-Net): image segmentation
+- [Cam-Record](https://github.com/YusufCihanGedik/Cam-Record): multi-camera RTSP recorder
+
+[LinkedIn](https://linkedin.com/in/yusuf-cihan-gedik)
